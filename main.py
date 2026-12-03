@@ -51,6 +51,8 @@ cars = [
     Car(2022, "Toyota", "Camry", 24000, 30000,"Excellent", "2.5L I4", [Service("Oil change", "2025-04-12", "Toyota Service Center")]),
     Car(2018, "Honda", "Civic", 16000, 85000,"Good", "2.0L I4", [Service("Tire replacement", "2024-08-20", "Tire Shop"),Service("Oil change", "2025-01-15", "Honda Service Center")]),
     Car(2021, "Chevrolet", "Silverado", 32000, 45000,"Excellent", "5.3L V8", [Service("Oil change", "2025-03-05", "Chevrolet Service Center")]),
+    Car(2018, "BMX", "X5", 31000, 33000, "Good", "3L I-6", [Service("Oil change", "2022-12-14", "BMW Dealership"),Service("Oil change", "2023-12-20", "BMW Dealership")]),
+    Car(2013, "Chevrolet", "Camaro", 20000, 24000, "5.3L V8", [Service("Oil change", "2015-04-20", "Chevrolet Dealership"),Service("Oil change", "2018-06-12", "Chevrolet Dealership")]),
     Car(2019, "Subaru", "WRX", 23000, 55000,"Good", "2.0L Turbo", [Service("Spark plug replacement", "2024-11-10", "Subaru Shop")])
 ]
 
