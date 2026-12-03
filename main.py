@@ -472,6 +472,6 @@ if __name__ == "__main__":
     run_tests()
 
     start_server(State(cars, "", "", 50000, -1, "None", 200000))
-    start_server(State(cars, "", "", 50000, -1, "None", 200000))
+
 
 
